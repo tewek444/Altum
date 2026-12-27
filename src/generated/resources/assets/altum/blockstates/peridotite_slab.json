@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/peridotite_slab"
+    },
+    "type=double": {
+      "model": "altum:block/peridotite"
+    },
+    "type=top": {
+      "model": "altum:block/peridotite_slab_top"
+    }
+  }
+}

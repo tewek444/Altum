@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/marble_slab"
+    },
+    "type=double": {
+      "model": "altum:block/marble"
+    },
+    "type=top": {
+      "model": "altum:block/marble_slab_top"
+    }
+  }
+}

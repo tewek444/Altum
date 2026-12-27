@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "altum:block/dry_cattail_bottom"
+    },
+    "half=upper": {
+      "model": "altum:block/dry_cattail_top"
+    }
+  }
+}

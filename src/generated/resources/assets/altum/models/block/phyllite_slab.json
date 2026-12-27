@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "altum:block/phyllite",
+    "side": "altum:block/phyllite",
+    "top": "altum:block/phyllite"
+  }
+}

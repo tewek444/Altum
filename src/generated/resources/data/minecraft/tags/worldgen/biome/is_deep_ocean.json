@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "altum:deep_frozen_ocean",
+    "altum:deep_cold_ocean",
+    "altum:deep_ocean",
+    "altum:deep_lukewarm_ocean"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "altum:block/gneiss",
+    "side": "altum:block/gneiss",
+    "top": "altum:block/gneiss"
+  }
+}

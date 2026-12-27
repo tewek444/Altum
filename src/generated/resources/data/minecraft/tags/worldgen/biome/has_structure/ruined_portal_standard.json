@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "altum:mushroom_fields",
+    "altum:ice_spikes",
+    "altum:dripstone_caves",
+    "altum:lush_caves",
+    "altum:savanna",
+    "altum:snowy_plains",
+    "altum:plains",
+    "altum:sunflower_plains",
+    "altum:lake",
+    "altum:glowing_caves"
+  ]
+}

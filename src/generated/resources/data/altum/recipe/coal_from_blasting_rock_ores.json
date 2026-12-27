@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.1,
+  "group": "coal",
+  "ingredient": [
+    {
+      "item": "altum:bedded_sandstone_coal_ore"
+    },
+    {
+      "item": "altum:mudstone_coal_ore"
+    },
+    {
+      "item": "altum:shale_coal_ore"
+    },
+    {
+      "item": "altum:schist_coal_ore"
+    },
+    {
+      "item": "altum:quartzite_coal_ore"
+    },
+    {
+      "item": "altum:phyllite_coal_ore"
+    },
+    {
+      "item": "altum:gneiss_coal_ore"
+    },
+    {
+      "item": "altum:dark_granite_coal_ore"
+    },
+    {
+      "item": "altum:gabbro_coal_ore"
+    },
+    {
+      "item": "altum:amphibolite_coal_ore"
+    },
+    {
+      "item": "altum:migmatite_coal_ore"
+    },
+    {
+      "item": "altum:peridotite_coal_ore"
+    },
+    {
+      "item": "altum:eclogite_coal_ore"
+    },
+    {
+      "item": "altum:kimberlite_coal_ore"
+    },
+    {
+      "item": "altum:hornfels_coal_ore"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:coal"
+  }
+}

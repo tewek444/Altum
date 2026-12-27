@@ -1,0 +1,19 @@
+{
+  "values": [
+    "altum:bedded_sandstone_lapis_ore",
+    "altum:mudstone_lapis_ore",
+    "altum:shale_lapis_ore",
+    "altum:schist_lapis_ore",
+    "altum:quartzite_lapis_ore",
+    "altum:phyllite_lapis_ore",
+    "altum:gneiss_lapis_ore",
+    "altum:dark_granite_lapis_ore",
+    "altum:gabbro_lapis_ore",
+    "altum:amphibolite_lapis_ore",
+    "altum:migmatite_lapis_ore",
+    "altum:peridotite_lapis_ore",
+    "altum:eclogite_lapis_ore",
+    "altum:kimberlite_lapis_ore",
+    "altum:hornfels_lapis_ore"
+  ]
+}

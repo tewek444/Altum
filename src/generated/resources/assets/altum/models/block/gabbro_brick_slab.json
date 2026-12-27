@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "altum:block/gabbro_bricks",
+    "side": "altum:block/gabbro_bricks",
+    "top": "altum:block/gabbro_bricks"
+  }
+}

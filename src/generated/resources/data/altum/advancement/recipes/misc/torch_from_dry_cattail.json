@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dry_cattail": {
+      "conditions": {
+        "items": [
+          {
+            "items": "altum:dry_cattail"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "altum:torch_from_dry_cattail"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dry_cattail"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "altum:torch_from_dry_cattail"
+    ]
+  }
+}

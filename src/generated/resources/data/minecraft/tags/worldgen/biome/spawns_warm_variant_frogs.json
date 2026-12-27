@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "altum:desert",
+    "altum:warm_ocean",
+    "altum:mangrove_swamp",
+    "altum:willow_swamp"
+  ]
+}

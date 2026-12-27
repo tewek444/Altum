@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/polished_gabbro_slab"
+    },
+    "type=double": {
+      "model": "altum:block/polished_gabbro"
+    },
+    "type=top": {
+      "model": "altum:block/polished_gabbro_slab_top"
+    }
+  }
+}

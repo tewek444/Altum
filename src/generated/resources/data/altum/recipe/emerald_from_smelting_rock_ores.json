@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "group": "emerald",
+  "ingredient": [
+    {
+      "item": "altum:bedded_sandstone_emerald_ore"
+    },
+    {
+      "item": "altum:mudstone_emerald_ore"
+    },
+    {
+      "item": "altum:shale_emerald_ore"
+    },
+    {
+      "item": "altum:schist_emerald_ore"
+    },
+    {
+      "item": "altum:quartzite_emerald_ore"
+    },
+    {
+      "item": "altum:phyllite_emerald_ore"
+    },
+    {
+      "item": "altum:gneiss_emerald_ore"
+    },
+    {
+      "item": "altum:dark_granite_emerald_ore"
+    },
+    {
+      "item": "altum:gabbro_emerald_ore"
+    },
+    {
+      "item": "altum:amphibolite_emerald_ore"
+    },
+    {
+      "item": "altum:migmatite_emerald_ore"
+    },
+    {
+      "item": "altum:peridotite_emerald_ore"
+    },
+    {
+      "item": "altum:eclogite_emerald_ore"
+    },
+    {
+      "item": "altum:kimberlite_emerald_ore"
+    },
+    {
+      "item": "altum:hornfels_emerald_ore"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:emerald"
+  }
+}

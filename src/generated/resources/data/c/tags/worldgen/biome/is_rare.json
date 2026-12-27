@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "altum:sunflower_plains",
+    "altum:flower_forest",
+    "altum:old_growth_birch_forest",
+    "altum:old_growth_spruce_taiga",
+    "altum:bamboo_jungle",
+    "altum:sparse_jungle",
+    "altum:eroded_badlands",
+    "altum:savanna_plateau",
+    "altum:windswept_savanna",
+    "altum:ice_spikes",
+    "altum:windswept_gravelly_hills",
+    "altum:mushroom_fields",
+    "altum:deep_dark",
+    "altum:glowing_caves"
+  ]
+}

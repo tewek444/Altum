@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "altum:block/polished_migmatite",
+    "side": "altum:block/polished_migmatite",
+    "top": "altum:block/polished_migmatite"
+  }
+}

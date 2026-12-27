@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/template_glass_pane_post",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "edge": "altum:block/mica_window_top",
+    "pane": "altum:block/mica_window"
+  }
+}

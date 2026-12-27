@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "altum:badlands",
+    "altum:desert",
+    "altum:eroded_badlands",
+    "altum:savanna",
+    "altum:savanna_plateau",
+    "altum:windswept_savanna",
+    "altum:wooded_badlands"
+  ]
+}

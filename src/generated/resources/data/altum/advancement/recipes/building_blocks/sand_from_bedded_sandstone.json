@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sandstone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "altum:bedded_sandstone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "altum:sand_from_bedded_sandstone"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_sandstone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "altum:sand_from_bedded_sandstone"
+    ]
+  }
+}

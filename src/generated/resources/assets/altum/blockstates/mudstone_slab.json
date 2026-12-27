@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/mudstone_slab"
+    },
+    "type=double": {
+      "model": "altum:block/mudstone"
+    },
+    "type=top": {
+      "model": "altum:block/mudstone_slab_top"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_gneiss_cobble": {
+      "conditions": {
+        "items": [
+          {
+            "items": "altum:gneiss_cobble"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "altum:gneiss_cobble_slab"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_gneiss_cobble"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "altum:gneiss_cobble_slab"
+    ]
+  }
+}

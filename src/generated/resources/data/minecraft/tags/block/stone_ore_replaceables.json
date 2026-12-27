@@ -1,0 +1,13 @@
+{
+  "values": [
+    "altum:bedded_sandstone",
+    "altum:mudstone",
+    "altum:shale",
+    "altum:schist",
+    "altum:quartzite",
+    "altum:phyllite",
+    "altum:gneiss",
+    "altum:limestone",
+    "altum:marble"
+  ]
+}

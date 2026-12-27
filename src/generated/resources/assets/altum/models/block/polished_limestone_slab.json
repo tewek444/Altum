@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "altum:block/polished_limestone",
+    "side": "altum:block/polished_limestone",
+    "top": "altum:block/polished_limestone"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "altum:wooded_badlands",
+    "altum:savanna",
+    "altum:savanna_plateau",
+    "altum:sparse_jungle",
+    "altum:windswept_savanna",
+    "altum:windswept_forest",
+    "altum:windswept_hills",
+    "altum:windswept_gravelly_hills",
+    "altum:snowy_slopes",
+    "altum:jagged_peaks",
+    "altum:frozen_peaks",
+    "altum:dry_riverbed"
+  ]
+}

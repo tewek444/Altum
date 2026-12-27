@@ -1,0 +1,19 @@
+{
+  "values": [
+    "altum:bedded_sandstone_coal_ore",
+    "altum:mudstone_coal_ore",
+    "altum:shale_coal_ore",
+    "altum:schist_coal_ore",
+    "altum:quartzite_coal_ore",
+    "altum:phyllite_coal_ore",
+    "altum:gneiss_coal_ore",
+    "altum:dark_granite_coal_ore",
+    "altum:gabbro_coal_ore",
+    "altum:amphibolite_coal_ore",
+    "altum:migmatite_coal_ore",
+    "altum:peridotite_coal_ore",
+    "altum:eclogite_coal_ore",
+    "altum:kimberlite_coal_ore",
+    "altum:hornfels_coal_ore"
+  ]
+}

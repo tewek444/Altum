@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "altum:block/smooth_bedded_sandstone",
+    "side": "altum:block/smooth_bedded_sandstone",
+    "top": "altum:block/smooth_bedded_sandstone"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/limestone_brick_slab"
+    },
+    "type=double": {
+      "model": "altum:block/limestone_bricks"
+    },
+    "type=top": {
+      "model": "altum:block/limestone_brick_slab_top"
+    }
+  }
+}

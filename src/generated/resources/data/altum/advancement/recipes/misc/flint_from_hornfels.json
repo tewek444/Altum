@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_hornfels": {
+      "conditions": {
+        "items": [
+          {
+            "items": "altum:hornfels"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "altum:flint_from_hornfels"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_hornfels"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "altum:flint_from_hornfels"
+    ]
+  }
+}

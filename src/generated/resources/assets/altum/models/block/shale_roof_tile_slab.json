@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "altum:block/shale_roof_tiles",
+    "side": "altum:block/shale_roof_tiles",
+    "top": "altum:block/shale_roof_tiles"
+  }
+}

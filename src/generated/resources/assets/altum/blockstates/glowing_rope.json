@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "tip=false": {
+      "model": "altum:block/glowing_rope"
+    },
+    "tip=true": {
+      "model": "altum:block/glowing_rope_tip"
+    }
+  }
+}

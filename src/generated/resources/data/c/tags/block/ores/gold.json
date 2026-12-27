@@ -1,0 +1,19 @@
+{
+  "values": [
+    "altum:bedded_sandstone_gold_ore",
+    "altum:mudstone_gold_ore",
+    "altum:shale_gold_ore",
+    "altum:schist_gold_ore",
+    "altum:quartzite_gold_ore",
+    "altum:phyllite_gold_ore",
+    "altum:gneiss_gold_ore",
+    "altum:dark_granite_gold_ore",
+    "altum:gabbro_gold_ore",
+    "altum:amphibolite_gold_ore",
+    "altum:migmatite_gold_ore",
+    "altum:peridotite_gold_ore",
+    "altum:eclogite_gold_ore",
+    "altum:kimberlite_gold_ore",
+    "altum:hornfels_gold_ore"
+  ]
+}

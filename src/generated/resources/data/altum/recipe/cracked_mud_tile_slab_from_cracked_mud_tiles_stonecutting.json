@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "altum:cracked_mud_tiles"
+  },
+  "result": {
+    "count": 2,
+    "id": "altum:cracked_mud_tile_slab"
+  }
+}

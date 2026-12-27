@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_migmatite_bricks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "altum:migmatite_bricks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "altum:migmatite_brick_wall"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_migmatite_bricks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "altum:migmatite_brick_wall"
+    ]
+  }
+}

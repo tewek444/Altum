@@ -1,0 +1,10 @@
+{
+  "type": "altum:drying",
+  "ingredient": {
+    "item": "altum:reed"
+  },
+  "result": {
+    "count": 1,
+    "id": "altum:dry_reeds"
+  }
+}

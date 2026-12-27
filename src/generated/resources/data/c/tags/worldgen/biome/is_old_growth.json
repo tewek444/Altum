@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "altum:old_growth_birch_forest",
+    "altum:old_growth_pine_taiga",
+    "altum:old_growth_spruce_taiga"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "group": "gold_ingot",
+  "ingredient": [
+    {
+      "item": "altum:bedded_sandstone_gold_ore"
+    },
+    {
+      "item": "altum:mudstone_gold_ore"
+    },
+    {
+      "item": "altum:shale_gold_ore"
+    },
+    {
+      "item": "altum:schist_gold_ore"
+    },
+    {
+      "item": "altum:quartzite_gold_ore"
+    },
+    {
+      "item": "altum:phyllite_gold_ore"
+    },
+    {
+      "item": "altum:gneiss_gold_ore"
+    },
+    {
+      "item": "altum:dark_granite_gold_ore"
+    },
+    {
+      "item": "altum:gabbro_gold_ore"
+    },
+    {
+      "item": "altum:amphibolite_gold_ore"
+    },
+    {
+      "item": "altum:migmatite_gold_ore"
+    },
+    {
+      "item": "altum:peridotite_gold_ore"
+    },
+    {
+      "item": "altum:eclogite_gold_ore"
+    },
+    {
+      "item": "altum:kimberlite_gold_ore"
+    },
+    {
+      "item": "altum:hornfels_gold_ore"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:gold_ingot"
+  }
+}

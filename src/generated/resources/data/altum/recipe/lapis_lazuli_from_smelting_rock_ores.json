@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.2,
+  "group": "lapis_lazuli",
+  "ingredient": [
+    {
+      "item": "altum:bedded_sandstone_lapis_ore"
+    },
+    {
+      "item": "altum:mudstone_lapis_ore"
+    },
+    {
+      "item": "altum:shale_lapis_ore"
+    },
+    {
+      "item": "altum:schist_lapis_ore"
+    },
+    {
+      "item": "altum:quartzite_lapis_ore"
+    },
+    {
+      "item": "altum:phyllite_lapis_ore"
+    },
+    {
+      "item": "altum:gneiss_lapis_ore"
+    },
+    {
+      "item": "altum:dark_granite_lapis_ore"
+    },
+    {
+      "item": "altum:gabbro_lapis_ore"
+    },
+    {
+      "item": "altum:amphibolite_lapis_ore"
+    },
+    {
+      "item": "altum:migmatite_lapis_ore"
+    },
+    {
+      "item": "altum:peridotite_lapis_ore"
+    },
+    {
+      "item": "altum:eclogite_lapis_ore"
+    },
+    {
+      "item": "altum:kimberlite_lapis_ore"
+    },
+    {
+      "item": "altum:hornfels_lapis_ore"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:lapis_lazuli"
+  }
+}

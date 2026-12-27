@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "altum:block/dry_reed_thatch_top",
+    "side": "altum:block/dry_reed_thatch_side"
+  }
+}

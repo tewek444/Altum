@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/amphibolite_slab"
+    },
+    "type=double": {
+      "model": "altum:block/amphibolite"
+    },
+    "type=top": {
+      "model": "altum:block/amphibolite_slab_top"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "altum:bamboo_jungle",
+    "altum:mushroom_fields",
+    "altum:mangrove_swamp",
+    "altum:snowy_slopes",
+    "altum:frozen_peaks",
+    "altum:jagged_peaks",
+    "altum:swamp",
+    "altum:jungle",
+    "altum:willow_swamp"
+  ]
+}

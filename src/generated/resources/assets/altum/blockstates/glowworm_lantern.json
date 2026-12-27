@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "altum:block/glowworm_lantern"
+    },
+    "hanging=true": {
+      "model": "altum:block/glowworm_lantern_hanging"
+    }
+  }
+}

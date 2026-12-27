@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "altum:marble_bricks"
+  },
+  "result": {
+    "count": 1,
+    "id": "altum:marble_brick_stairs"
+  }
+}

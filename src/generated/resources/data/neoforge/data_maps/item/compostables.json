@@ -1,0 +1,28 @@
+{
+  "values": {
+    "altum:cattail": {
+      "chance": 0.3
+    },
+    "altum:dry_cattail": {
+      "chance": 0.3
+    },
+    "altum:dry_reeds": {
+      "chance": 0.3
+    },
+    "altum:reed": {
+      "chance": 0.3
+    },
+    "altum:spanish_moss": {
+      "chance": 0.3
+    },
+    "altum:water_grass": {
+      "chance": 0.3
+    },
+    "altum:willow_leaves": {
+      "chance": 0.3
+    },
+    "altum:willow_sapling": {
+      "chance": 0.3
+    }
+  }
+}

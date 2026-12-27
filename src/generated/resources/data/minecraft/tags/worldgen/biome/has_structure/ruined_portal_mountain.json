@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "altum:savanna_plateau",
+    "altum:windswept_savanna",
+    "altum:stony_shore"
+  ]
+}

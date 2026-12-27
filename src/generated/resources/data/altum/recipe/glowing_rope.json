@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "altum:glowing_threads"
+    },
+    {
+      "item": "altum:glowing_threads"
+    },
+    {
+      "item": "altum:glowing_threads"
+    },
+    {
+      "item": "altum:glowing_threads"
+    },
+    {
+      "item": "minecraft:string"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "altum:glowing_rope"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/schist_slab"
+    },
+    "type=double": {
+      "model": "altum:block/schist"
+    },
+    "type=top": {
+      "model": "altum:block/schist_slab_top"
+    }
+  }
+}

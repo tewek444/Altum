@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "altum:desert",
+    "altum:plains",
+    "altum:savanna",
+    "altum:snowy_plains",
+    "altum:taiga",
+    "altum:grove"
+  ]
+}

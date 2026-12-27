@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "altum:jungle",
+    "altum:bamboo_jungle",
+    "altum:sparse_jungle",
+    "altum:desert",
+    "altum:badlands",
+    "altum:wooded_badlands",
+    "altum:eroded_badlands",
+    "altum:savanna",
+    "altum:savanna_plateau",
+    "altum:windswept_savanna",
+    "altum:stony_peaks",
+    "altum:mushroom_fields",
+    "altum:warm_ocean",
+    "altum:dry_riverbed",
+    "altum:lava_rivers"
+  ]
+}

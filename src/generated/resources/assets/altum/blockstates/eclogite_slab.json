@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/eclogite_slab"
+    },
+    "type=double": {
+      "model": "altum:block/eclogite"
+    },
+    "type=top": {
+      "model": "altum:block/eclogite_slab_top"
+    }
+  }
+}

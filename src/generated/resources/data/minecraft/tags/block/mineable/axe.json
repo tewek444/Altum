@@ -1,0 +1,23 @@
+{
+  "values": [
+    "altum:wicker_basket",
+    "altum:cypress_knee",
+    "altum:willow_log",
+    "altum:willow_planks",
+    "altum:willow_wood",
+    "altum:stripped_willow_log",
+    "altum:stripped_willow_wood",
+    "altum:willow_stairs",
+    "altum:willow_slab",
+    "altum:willow_fence",
+    "altum:willow_fence_gate",
+    "altum:willow_door",
+    "altum:willow_trapdoor",
+    "altum:willow_pressure_plate",
+    "altum:willow_button",
+    "altum:willow_sign",
+    "altum:willow_wall_sign",
+    "altum:willow_hanging_sign",
+    "altum:willow_wall_hanging_sign"
+  ]
+}

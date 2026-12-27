@@ -1,0 +1,19 @@
+{
+  "values": [
+    "altum:bedded_sandstone_iron_ore",
+    "altum:mudstone_iron_ore",
+    "altum:shale_iron_ore",
+    "altum:schist_iron_ore",
+    "altum:quartzite_iron_ore",
+    "altum:phyllite_iron_ore",
+    "altum:gneiss_iron_ore",
+    "altum:dark_granite_iron_ore",
+    "altum:gabbro_iron_ore",
+    "altum:amphibolite_iron_ore",
+    "altum:migmatite_iron_ore",
+    "altum:peridotite_iron_ore",
+    "altum:eclogite_iron_ore",
+    "altum:kimberlite_iron_ore",
+    "altum:hornfels_iron_ore"
+  ]
+}

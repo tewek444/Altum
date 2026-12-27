@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 1.0,
+  "group": "diamond",
+  "ingredient": [
+    {
+      "item": "altum:bedded_sandstone_diamond_ore"
+    },
+    {
+      "item": "altum:mudstone_diamond_ore"
+    },
+    {
+      "item": "altum:shale_diamond_ore"
+    },
+    {
+      "item": "altum:schist_diamond_ore"
+    },
+    {
+      "item": "altum:quartzite_diamond_ore"
+    },
+    {
+      "item": "altum:phyllite_diamond_ore"
+    },
+    {
+      "item": "altum:gneiss_diamond_ore"
+    },
+    {
+      "item": "altum:dark_granite_diamond_ore"
+    },
+    {
+      "item": "altum:gabbro_diamond_ore"
+    },
+    {
+      "item": "altum:amphibolite_diamond_ore"
+    },
+    {
+      "item": "altum:migmatite_diamond_ore"
+    },
+    {
+      "item": "altum:peridotite_diamond_ore"
+    },
+    {
+      "item": "altum:eclogite_diamond_ore"
+    },
+    {
+      "item": "altum:kimberlite_diamond_ore"
+    },
+    {
+      "item": "altum:hornfels_diamond_ore"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:diamond"
+  }
+}

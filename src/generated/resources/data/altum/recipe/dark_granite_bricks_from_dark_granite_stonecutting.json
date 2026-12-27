@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "altum:dark_granite"
+  },
+  "result": {
+    "count": 1,
+    "id": "altum:dark_granite_bricks"
+  }
+}

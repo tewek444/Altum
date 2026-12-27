@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "altum:glow_ink_sac_from_glowing_threads"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_threads": {
+      "conditions": {
+        "items": [
+          {
+            "items": "altum:glowing_threads"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_threads"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "altum:glow_ink_sac_from_glowing_threads"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "altum:gneiss"
+  },
+  "result": {
+    "count": 1,
+    "id": "altum:polished_gneiss_stairs"
+  }
+}

@@ -1,0 +1,70 @@
+# Epic World site benchmark, world seed 42, radius 4 chunks (9x9 = 81 chunks per run).
+# Columns: label;biome;centerChunkX;centerChunkZ;warmup
+# Order: two warmup runs, then three waves (one run per site in each wave) so that slow drift or background load
+# affects all sites alike. Centres were chosen by SitePicker (see BENCHMARK.md) as 9x9 chunk squares dominated by the
+# biome; each site's three centres are in different places of the same biome and far enough apart not to share chunks.
+warmup;plains;4000;4000;1
+warmup;forest;4020;4000;1
+# wave 1
+plains;plains;84;-263;0
+sunflower_plains;sunflower_plains;-234;-370;0
+meadow;meadow;94;-141;0
+taiga;taiga;336;-467;0
+snowy_taiga;snowy_taiga;61;-822;0
+snowy_plains;snowy_plains;30;-810;0
+dark_forest;dark_forest;-43;825;0
+flower_forest;flower_forest;-1145;211;0
+jungle;jungle;381;520;0
+desert;desert;52;-102;0
+savanna;savanna;35;-73;0
+badlands;badlands;617;-271;0
+wooded_badlands;wooded_badlands;642;-243;0
+willow_swamp;willow_swamp;389;685;0
+giant_stone_forest;giant_stone_forest;-157;511;0
+marble_caves;marble_caves;-657;-480;0
+jagged_peaks;jagged_peaks;288;-375;0
+grove;grove;193;-317;0
+ocean;ocean;-165;8;0
+deep_cold_ocean;deep_cold_ocean;723;-841;0
+# wave 2
+plains;plains;86;-214;0
+sunflower_plains;sunflower_plains;-234;-388;0
+meadow;meadow;112;-137;0
+taiga;taiga;368;-477;0
+snowy_taiga;snowy_taiga;57;-840;0
+snowy_plains;snowy_plains;25;-828;0
+dark_forest;dark_forest;-38;862;0
+flower_forest;flower_forest;-1163;205;0
+jungle;jungle;289;748;0
+desert;desert;70;-100;0
+savanna;savanna;30;-91;0
+badlands;badlands;613;-289;0
+wooded_badlands;wooded_badlands;660;-243;0
+willow_swamp;willow_swamp;396;704;0
+giant_stone_forest;giant_stone_forest;-156;529;0
+marble_caves;marble_caves;-868;-239;0
+jagged_peaks;jagged_peaks;306;-375;0
+grove;grove;168;-354;0
+ocean;ocean;-190;4;0
+deep_cold_ocean;deep_cold_ocean;741;-836;0
+# wave 3
+plains;plains;138;-245;0
+sunflower_plains;sunflower_plains;-230;-406;0
+meadow;meadow;68;-206;0
+taiga;taiga;386;-478;0
+snowy_taiga;snowy_taiga;39;-831;0
+snowy_plains;snowy_plains;48;-814;0
+dark_forest;dark_forest;-20;856;0
+flower_forest;flower_forest;-1165;187;0
+jungle;jungle;269;770;0
+desert;desert;51;-120;0
+savanna;savanna;12;-91;0
+badlands;badlands;635;-271;0
+wooded_badlands;wooded_badlands;678;-243;0
+willow_swamp;willow_swamp;378;703;0
+giant_stone_forest;giant_stone_forest;-175;513;0
+marble_caves;marble_caves;-871;-221;0
+jagged_peaks;jagged_peaks;296;-393;0
+grove;grove;163;-385;0
+ocean;ocean;-171;30;0
+deep_cold_ocean;deep_cold_ocean;722;-862;0

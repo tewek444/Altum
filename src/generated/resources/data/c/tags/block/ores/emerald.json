@@ -1,0 +1,19 @@
+{
+  "values": [
+    "altum:bedded_sandstone_emerald_ore",
+    "altum:mudstone_emerald_ore",
+    "altum:shale_emerald_ore",
+    "altum:schist_emerald_ore",
+    "altum:quartzite_emerald_ore",
+    "altum:phyllite_emerald_ore",
+    "altum:gneiss_emerald_ore",
+    "altum:dark_granite_emerald_ore",
+    "altum:gabbro_emerald_ore",
+    "altum:amphibolite_emerald_ore",
+    "altum:migmatite_emerald_ore",
+    "altum:peridotite_emerald_ore",
+    "altum:eclogite_emerald_ore",
+    "altum:kimberlite_emerald_ore",
+    "altum:hornfels_emerald_ore"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "altum:plains",
+    "altum:sunflower_plains",
+    "altum:forest",
+    "altum:flower_forest",
+    "altum:birch_forest",
+    "altum:old_growth_birch_forest",
+    "altum:dark_forest",
+    "altum:cherry_grove",
+    "altum:meadow",
+    "altum:swamp",
+    "altum:mangrove_swamp",
+    "altum:beach",
+    "altum:ocean",
+    "altum:deep_ocean",
+    "altum:lake"
+  ]
+}

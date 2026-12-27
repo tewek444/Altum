@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "altum:mossy_limestone"
+  },
+  "result": {
+    "count": 1,
+    "id": "altum:mossy_limestone_wall"
+  }
+}

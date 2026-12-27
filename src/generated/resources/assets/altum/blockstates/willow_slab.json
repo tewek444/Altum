@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/willow_slab"
+    },
+    "type=double": {
+      "model": "altum:block/willow_planks"
+    },
+    "type=top": {
+      "model": "altum:block/willow_slab_top"
+    }
+  }
+}

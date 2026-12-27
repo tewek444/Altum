@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "altum:jagged_peaks",
+    "altum:frozen_peaks",
+    "altum:stony_peaks"
+  ]
+}

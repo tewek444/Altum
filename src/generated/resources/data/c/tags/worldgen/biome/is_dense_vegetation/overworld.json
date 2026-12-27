@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "altum:dark_forest",
+    "altum:old_growth_birch_forest",
+    "altum:old_growth_spruce_taiga",
+    "altum:jungle",
+    "altum:bamboo_jungle",
+    "altum:mangrove_swamp",
+    "altum:willow_swamp"
+  ]
+}

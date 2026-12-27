@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/quartzite_slab"
+    },
+    "type=double": {
+      "model": "altum:block/quartzite"
+    },
+    "type=top": {
+      "model": "altum:block/quartzite_slab_top"
+    }
+  }
+}

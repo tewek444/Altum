@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "tip=false": {
+      "model": "altum:block/spanish_moss"
+    },
+    "tip=true": {
+      "model": "altum:block/spanish_moss_tip"
+    }
+  }
+}

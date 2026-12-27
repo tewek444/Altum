@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "altum:lush_caves",
+    "altum:dripstone_caves",
+    "altum:deep_dark",
+    "altum:glowing_caves",
+    "altum:lava_rivers"
+  ]
+}

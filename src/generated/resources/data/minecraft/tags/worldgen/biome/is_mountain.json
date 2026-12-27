@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "altum:meadow",
+    "altum:frozen_peaks",
+    "altum:jagged_peaks",
+    "altum:stony_peaks",
+    "altum:snowy_slopes",
+    "altum:cherry_grove"
+  ]
+}

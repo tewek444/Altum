@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "altum:block/willow_planks",
+    "side": "altum:block/willow_planks",
+    "top": "altum:block/willow_planks"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    "altum:dark_granite",
+    "altum:gabbro",
+    "altum:amphibolite",
+    "altum:migmatite",
+    "altum:peridotite",
+    "altum:eclogite",
+    "altum:kimberlite",
+    "altum:hornfels"
+  ]
+}

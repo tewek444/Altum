@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_reed": {
+      "conditions": {
+        "items": [
+          {
+            "items": "altum:reed"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "altum:paper_from_reed"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_reed"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "altum:paper_from_reed"
+    ]
+  }
+}

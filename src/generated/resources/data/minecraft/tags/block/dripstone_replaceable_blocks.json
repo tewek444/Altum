@@ -1,0 +1,19 @@
+{
+  "values": [
+    "altum:bedded_sandstone",
+    "altum:mudstone",
+    "altum:shale",
+    "altum:schist",
+    "altum:quartzite",
+    "altum:phyllite",
+    "altum:gneiss",
+    "altum:dark_granite",
+    "altum:gabbro",
+    "altum:amphibolite",
+    "altum:migmatite",
+    "altum:peridotite",
+    "altum:eclogite",
+    "altum:kimberlite",
+    "altum:hornfels"
+  ]
+}

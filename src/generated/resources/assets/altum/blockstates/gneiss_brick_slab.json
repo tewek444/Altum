@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/gneiss_brick_slab"
+    },
+    "type=double": {
+      "model": "altum:block/gneiss_bricks"
+    },
+    "type=top": {
+      "model": "altum:block/gneiss_brick_slab_top"
+    }
+  }
+}

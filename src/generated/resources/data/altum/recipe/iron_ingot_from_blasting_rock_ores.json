@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "iron_ingot",
+  "ingredient": [
+    {
+      "item": "altum:bedded_sandstone_iron_ore"
+    },
+    {
+      "item": "altum:mudstone_iron_ore"
+    },
+    {
+      "item": "altum:shale_iron_ore"
+    },
+    {
+      "item": "altum:schist_iron_ore"
+    },
+    {
+      "item": "altum:quartzite_iron_ore"
+    },
+    {
+      "item": "altum:phyllite_iron_ore"
+    },
+    {
+      "item": "altum:gneiss_iron_ore"
+    },
+    {
+      "item": "altum:dark_granite_iron_ore"
+    },
+    {
+      "item": "altum:gabbro_iron_ore"
+    },
+    {
+      "item": "altum:amphibolite_iron_ore"
+    },
+    {
+      "item": "altum:migmatite_iron_ore"
+    },
+    {
+      "item": "altum:peridotite_iron_ore"
+    },
+    {
+      "item": "altum:eclogite_iron_ore"
+    },
+    {
+      "item": "altum:kimberlite_iron_ore"
+    },
+    {
+      "item": "altum:hornfels_iron_ore"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:iron_ingot"
+  }
+}

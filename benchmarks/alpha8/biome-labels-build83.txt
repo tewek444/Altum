@@ -1,0 +1,67 @@
+﻿WARN StatusConsoleListener Advanced terminal features are not available in this environment
+catalog giant_stone_forest: retired=true enabled=false
+catalog atoll: retired=true enabled=false
+catalog marble_caves: retired=true enabled=false
+catalog willow_swamp: retired=false enabled=true
+site warmup               ( 4000, 4000) label=plains share=0,00 | actual: ocean=1,00
+site warmup               ( 4020, 4000) label=forest share=0,00 | actual: ocean=1,00
+site plains               (   84, -263) label=plains share=1,00 | actual: plains=1,00
+site sunflower_plains     ( -234, -370) label=sunflower_plains share=1,00 | actual: sunflower_plains=1,00
+site meadow               (   94, -141) label=meadow share=1,00 | actual: meadow=1,00
+site taiga                (  336, -467) label=taiga share=1,00 | actual: taiga=1,00
+site snowy_taiga          (   61, -822) label=snowy_taiga share=1,00 | actual: snowy_taiga=1,00
+site snowy_plains         (   30, -810) label=snowy_plains share=1,00 | actual: snowy_plains=1,00
+site dark_forest          (  -43,  825) label=dark_forest share=1,00 | actual: dark_forest=1,00
+site flower_forest        (-1145,  211) label=flower_forest share=1,00 | actual: flower_forest=1,00
+site jungle               (  381,  520) label=jungle share=1,00 | actual: jungle=1,00
+site desert               (   52, -102) label=desert share=1,00 | actual: desert=1,00
+site savanna              (   35,  -73) label=savanna share=1,00 | actual: savanna=1,00
+site badlands             (  617, -271) label=badlands share=1,00 | actual: badlands=1,00
+site wooded_badlands      (  642, -243) label=wooded_badlands share=1,00 | actual: wooded_badlands=1,00
+site willow_swamp         (  389,  685) label=willow_swamp share=0,00 | actual: sparse_jungle=1,00
+site giant_stone_forest   ( -157,  511) label=giant_stone_forest share=0,00 | actual: meadow=1,00
+site marble_caves         ( -657, -480) label=marble_caves share=0,00 | actual: lake=0,90 forest=0,05 meadow=0,05
+site jagged_peaks         (  288, -375) label=jagged_peaks share=1,00 | actual: jagged_peaks=1,00
+site grove                (  193, -317) label=grove share=1,00 | actual: grove=1,00
+site ocean                ( -165,    8) label=ocean share=1,00 | actual: ocean=1,00
+site deep_cold_ocean      (  723, -841) label=deep_cold_ocean share=1,00 | actual: deep_cold_ocean=1,00
+site plains               (   86, -214) label=plains share=0,98 | actual: plains=0,98 meadow=0,02
+site sunflower_plains     ( -234, -388) label=sunflower_plains share=1,00 | actual: sunflower_plains=1,00
+site meadow               (  112, -137) label=meadow share=1,00 | actual: meadow=1,00
+site taiga                (  368, -477) label=taiga share=0,99 | actual: taiga=0,99 grove=0,01
+site snowy_taiga          (   57, -840) label=snowy_taiga share=1,00 | actual: snowy_taiga=1,00
+site snowy_plains         (   25, -828) label=snowy_plains share=1,00 | actual: snowy_plains=1,00
+site dark_forest          (  -38,  862) label=dark_forest share=1,00 | actual: dark_forest=1,00
+site flower_forest        (-1163,  205) label=flower_forest share=1,00 | actual: flower_forest=1,00
+site jungle               (  289,  748) label=jungle share=1,00 | actual: jungle=1,00
+site desert               (   70, -100) label=desert share=1,00 | actual: desert=1,00
+site savanna              (   30,  -91) label=savanna share=1,00 | actual: savanna=1,00
+site badlands             (  613, -289) label=badlands share=1,00 | actual: badlands=1,00
+site wooded_badlands      (  660, -243) label=wooded_badlands share=1,00 | actual: wooded_badlands=1,00
+site willow_swamp         (  396,  704) label=willow_swamp share=0,00 | actual: sparse_jungle=0,58 beach=0,22 jungle=0,20
+site giant_stone_forest   ( -156,  529) label=giant_stone_forest share=0,00 | actual: meadow=1,00
+site marble_caves         ( -868, -239) label=marble_caves share=0,00 | actual: lake=0,73 taiga=0,25 stony_shore=0,02
+site jagged_peaks         (  306, -375) label=jagged_peaks share=1,00 | actual: jagged_peaks=1,00
+site grove                (  168, -354) label=grove share=1,00 | actual: grove=1,00
+site ocean                ( -190,    4) label=ocean share=1,00 | actual: ocean=1,00
+site deep_cold_ocean      (  741, -836) label=deep_cold_ocean share=1,00 | actual: deep_cold_ocean=1,00
+site plains               (  138, -245) label=plains share=0,78 | actual: plains=0,78 meadow=0,12 desert=0,10
+site sunflower_plains     ( -230, -406) label=sunflower_plains share=1,00 | actual: sunflower_plains=1,00
+site meadow               (   68, -206) label=meadow share=1,00 | actual: meadow=1,00
+site taiga                (  386, -478) label=taiga share=0,73 | actual: taiga=0,73 grove=0,22 meadow=0,05
+site snowy_taiga          (   39, -831) label=snowy_taiga share=1,00 | actual: snowy_taiga=1,00
+site snowy_plains         (   48, -814) label=snowy_plains share=1,00 | actual: snowy_plains=1,00
+site dark_forest          (  -20,  856) label=dark_forest share=1,00 | actual: dark_forest=1,00
+site flower_forest        (-1165,  187) label=flower_forest share=1,00 | actual: flower_forest=1,00
+site jungle               (  269,  770) label=jungle share=1,00 | actual: jungle=1,00
+site desert               (   51, -120) label=desert share=1,00 | actual: desert=1,00
+site savanna              (   12,  -91) label=savanna share=1,00 | actual: savanna=1,00
+site badlands             (  635, -271) label=badlands share=1,00 | actual: badlands=1,00
+site wooded_badlands      (  678, -243) label=wooded_badlands share=1,00 | actual: wooded_badlands=1,00
+site willow_swamp         (  378,  703) label=willow_swamp share=0,00 | actual: sparse_jungle=1,00
+site giant_stone_forest   ( -175,  513) label=giant_stone_forest share=0,00 | actual: meadow=1,00
+site marble_caves         ( -871, -221) label=marble_caves share=0,00 | actual: taiga=0,68 lake=0,32
+site jagged_peaks         (  296, -393) label=jagged_peaks share=1,00 | actual: jagged_peaks=1,00
+site grove                (  163, -385) label=grove share=1,00 | actual: grove=1,00
+site ocean                ( -171,   30) label=ocean share=1,00 | actual: ocean=1,00
+site deep_cold_ocean      (  722, -862) label=deep_cold_ocean share=1,00 | actual: deep_cold_ocean=1,00

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/dry_reed_thatch_slab"
+    },
+    "type=double": {
+      "model": "altum:block/dry_reed_thatch"
+    },
+    "type=top": {
+      "model": "altum:block/dry_reed_thatch_slab_top"
+    }
+  }
+}

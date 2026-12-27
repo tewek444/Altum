@@ -1,0 +1,19 @@
+{
+  "values": [
+    "altum:bedded_sandstone_diamond_ore",
+    "altum:mudstone_diamond_ore",
+    "altum:shale_diamond_ore",
+    "altum:schist_diamond_ore",
+    "altum:quartzite_diamond_ore",
+    "altum:phyllite_diamond_ore",
+    "altum:gneiss_diamond_ore",
+    "altum:dark_granite_diamond_ore",
+    "altum:gabbro_diamond_ore",
+    "altum:amphibolite_diamond_ore",
+    "altum:migmatite_diamond_ore",
+    "altum:peridotite_diamond_ore",
+    "altum:eclogite_diamond_ore",
+    "altum:kimberlite_diamond_ore",
+    "altum:hornfels_diamond_ore"
+  ]
+}

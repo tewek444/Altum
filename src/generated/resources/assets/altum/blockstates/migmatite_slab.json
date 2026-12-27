@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/migmatite_slab"
+    },
+    "type=double": {
+      "model": "altum:block/migmatite"
+    },
+    "type=top": {
+      "model": "altum:block/migmatite_slab_top"
+    }
+  }
+}

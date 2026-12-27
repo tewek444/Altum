@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "altum:kimberlite"
+    },
+    {
+      "item": "altum:kimberlite"
+    },
+    {
+      "item": "altum:kimberlite"
+    },
+    {
+      "item": "altum:kimberlite"
+    },
+    {
+      "item": "minecraft:water_bucket"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "altum:kimberlite_clay"
+  }
+}

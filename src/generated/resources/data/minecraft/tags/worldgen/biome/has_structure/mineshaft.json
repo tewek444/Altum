@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "altum:stony_shore",
+    "altum:mushroom_fields",
+    "altum:ice_spikes",
+    "altum:windswept_savanna",
+    "altum:desert",
+    "altum:savanna",
+    "altum:snowy_plains",
+    "altum:plains",
+    "altum:sunflower_plains",
+    "altum:swamp",
+    "altum:mangrove_swamp",
+    "altum:savanna_plateau",
+    "altum:dripstone_caves",
+    "altum:lush_caves",
+    "altum:lake",
+    "altum:willow_swamp",
+    "altum:glowing_caves",
+    "altum:dry_riverbed",
+    "altum:lava_rivers"
+  ]
+}

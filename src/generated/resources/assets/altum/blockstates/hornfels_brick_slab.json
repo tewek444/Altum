@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/hornfels_brick_slab"
+    },
+    "type=double": {
+      "model": "altum:block/hornfels_bricks"
+    },
+    "type=top": {
+      "model": "altum:block/hornfels_brick_slab_top"
+    }
+  }
+}

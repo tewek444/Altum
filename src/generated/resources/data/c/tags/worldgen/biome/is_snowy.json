@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "altum:snowy_beach",
+    "altum:snowy_plains",
+    "altum:ice_spikes",
+    "altum:snowy_taiga",
+    "altum:grove",
+    "altum:snowy_slopes",
+    "altum:jagged_peaks",
+    "altum:frozen_peaks"
+  ]
+}

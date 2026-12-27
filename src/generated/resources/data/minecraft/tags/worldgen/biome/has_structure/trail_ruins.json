@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "altum:taiga",
+    "altum:snowy_taiga",
+    "altum:old_growth_pine_taiga",
+    "altum:old_growth_spruce_taiga",
+    "altum:old_growth_birch_forest",
+    "altum:jungle"
+  ]
+}

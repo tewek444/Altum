@@ -1,0 +1,19 @@
+{
+  "values": [
+    "altum:bedded_sandstone_copper_ore",
+    "altum:mudstone_copper_ore",
+    "altum:shale_copper_ore",
+    "altum:schist_copper_ore",
+    "altum:quartzite_copper_ore",
+    "altum:phyllite_copper_ore",
+    "altum:gneiss_copper_ore",
+    "altum:dark_granite_copper_ore",
+    "altum:gabbro_copper_ore",
+    "altum:amphibolite_copper_ore",
+    "altum:migmatite_copper_ore",
+    "altum:peridotite_copper_ore",
+    "altum:eclogite_copper_ore",
+    "altum:kimberlite_copper_ore",
+    "altum:hornfels_copper_ore"
+  ]
+}

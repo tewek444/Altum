@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "altum:forest",
+    "altum:flower_forest",
+    "altum:birch_forest",
+    "altum:dark_forest",
+    "altum:old_growth_birch_forest",
+    "altum:windswept_forest"
+  ]
+}

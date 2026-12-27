@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_glowworms": {
+      "conditions": {
+        "items": [
+          {
+            "items": "altum:glowworms"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "altum:glowworm_jar"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_glowworms"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "altum:glowworm_jar"
+    ]
+  }
+}

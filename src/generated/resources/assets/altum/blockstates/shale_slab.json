@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/shale_slab"
+    },
+    "type=double": {
+      "model": "altum:block/shale"
+    },
+    "type=top": {
+      "model": "altum:block/shale_slab_top"
+    }
+  }
+}

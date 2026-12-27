@@ -1,0 +1,10 @@
+{
+  "values": {
+    "altum:dry_cattail": {
+      "burn_time": 100
+    },
+    "altum:dry_reeds": {
+      "burn_time": 100
+    }
+  }
+}

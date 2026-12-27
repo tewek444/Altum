@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "altum:block/gabbro",
+    "side": "altum:block/gabbro",
+    "top": "altum:block/gabbro"
+  }
+}

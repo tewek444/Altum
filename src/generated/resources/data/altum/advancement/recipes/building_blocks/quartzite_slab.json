@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_quartzite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "altum:quartzite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "altum:quartzite_slab"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_quartzite"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "altum:quartzite_slab"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "altum:swamp",
+    "altum:mangrove_swamp",
+    "altum:jungle",
+    "altum:bamboo_jungle",
+    "altum:sparse_jungle",
+    "altum:beach",
+    "altum:lush_caves",
+    "altum:dripstone_caves",
+    "altum:willow_swamp",
+    "altum:glowing_caves"
+  ]
+}

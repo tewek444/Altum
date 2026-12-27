@@ -1,0 +1,19 @@
+{
+  "values": [
+    "altum:bedded_sandstone_redstone_ore",
+    "altum:mudstone_redstone_ore",
+    "altum:shale_redstone_ore",
+    "altum:schist_redstone_ore",
+    "altum:quartzite_redstone_ore",
+    "altum:phyllite_redstone_ore",
+    "altum:gneiss_redstone_ore",
+    "altum:dark_granite_redstone_ore",
+    "altum:gabbro_redstone_ore",
+    "altum:amphibolite_redstone_ore",
+    "altum:migmatite_redstone_ore",
+    "altum:peridotite_redstone_ore",
+    "altum:eclogite_redstone_ore",
+    "altum:kimberlite_redstone_ore",
+    "altum:hornfels_redstone_ore"
+  ]
+}

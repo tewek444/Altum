@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "altum:taiga",
+    "altum:old_growth_pine_taiga",
+    "altum:old_growth_spruce_taiga",
+    "altum:windswept_hills",
+    "altum:windswept_gravelly_hills",
+    "altum:windswept_forest",
+    "altum:snowy_plains",
+    "altum:ice_spikes",
+    "altum:grove",
+    "altum:snowy_slopes",
+    "altum:jagged_peaks",
+    "altum:frozen_peaks",
+    "altum:stony_shore",
+    "altum:snowy_beach",
+    "altum:snowy_taiga",
+    "altum:frozen_river",
+    "altum:cold_ocean",
+    "altum:frozen_ocean",
+    "altum:deep_cold_ocean",
+    "altum:deep_frozen_ocean"
+  ]
+}

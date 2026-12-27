@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "copper_ingot",
+  "ingredient": [
+    {
+      "item": "altum:bedded_sandstone_copper_ore"
+    },
+    {
+      "item": "altum:mudstone_copper_ore"
+    },
+    {
+      "item": "altum:shale_copper_ore"
+    },
+    {
+      "item": "altum:schist_copper_ore"
+    },
+    {
+      "item": "altum:quartzite_copper_ore"
+    },
+    {
+      "item": "altum:phyllite_copper_ore"
+    },
+    {
+      "item": "altum:gneiss_copper_ore"
+    },
+    {
+      "item": "altum:dark_granite_copper_ore"
+    },
+    {
+      "item": "altum:gabbro_copper_ore"
+    },
+    {
+      "item": "altum:amphibolite_copper_ore"
+    },
+    {
+      "item": "altum:migmatite_copper_ore"
+    },
+    {
+      "item": "altum:peridotite_copper_ore"
+    },
+    {
+      "item": "altum:eclogite_copper_ore"
+    },
+    {
+      "item": "altum:kimberlite_copper_ore"
+    },
+    {
+      "item": "altum:hornfels_copper_ore"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:copper_ingot"
+  }
+}

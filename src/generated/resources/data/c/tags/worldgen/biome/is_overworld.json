@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "altum:lake",
+    "altum:willow_swamp",
+    "altum:glowing_caves",
+    "altum:dry_riverbed",
+    "altum:lava_rivers"
+  ]
+}

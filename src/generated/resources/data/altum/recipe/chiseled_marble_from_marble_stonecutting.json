@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "altum:marble"
+  },
+  "result": {
+    "count": 1,
+    "id": "altum:chiseled_marble"
+  }
+}

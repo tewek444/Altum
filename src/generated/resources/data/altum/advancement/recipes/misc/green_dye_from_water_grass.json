@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "altum:green_dye_from_water_grass"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_water_grass": {
+      "conditions": {
+        "items": [
+          {
+            "items": "altum:water_grass"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_water_grass"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "altum:green_dye_from_water_grass"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "altum:wooded_badlands",
+    "altum:savanna_plateau",
+    "altum:cherry_grove",
+    "altum:meadow"
+  ]
+}

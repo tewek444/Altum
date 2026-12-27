@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "altum:schist"
+    },
+    "P": {
+      "item": "minecraft:glass_pane"
+    }
+  },
+  "pattern": [
+    " # ",
+    "#P#",
+    " # "
+  ],
+  "result": {
+    "count": 4,
+    "id": "altum:mica_window"
+  }
+}

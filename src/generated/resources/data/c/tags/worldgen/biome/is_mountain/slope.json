@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "altum:snowy_slopes",
+    "altum:meadow",
+    "altum:grove",
+    "altum:cherry_grove"
+  ]
+}

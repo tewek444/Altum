@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "altum:block/quartzite_tiles",
+    "side": "altum:block/quartzite_tiles",
+    "top": "altum:block/quartzite_tiles"
+  }
+}

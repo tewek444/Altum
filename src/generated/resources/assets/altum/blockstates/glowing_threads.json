@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "tip=false": {
+      "model": "altum:block/glowing_threads"
+    },
+    "tip=true": {
+      "model": "altum:block/glowing_threads_tip"
+    }
+  }
+}

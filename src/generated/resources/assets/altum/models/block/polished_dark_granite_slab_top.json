@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "altum:block/polished_dark_granite",
+    "side": "altum:block/polished_dark_granite",
+    "top": "altum:block/polished_dark_granite"
+  }
+}

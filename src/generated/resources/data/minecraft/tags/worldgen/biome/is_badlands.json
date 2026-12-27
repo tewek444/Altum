@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "altum:badlands",
+    "altum:eroded_badlands",
+    "altum:wooded_badlands"
+  ]
+}

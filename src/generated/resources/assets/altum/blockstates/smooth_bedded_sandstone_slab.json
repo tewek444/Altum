@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/smooth_bedded_sandstone_slab"
+    },
+    "type=double": {
+      "model": "altum:block/smooth_bedded_sandstone"
+    },
+    "type=top": {
+      "model": "altum:block/smooth_bedded_sandstone_slab_top"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "altum:block/siltstone_slab"
+    },
+    "type=double": {
+      "model": "altum:block/siltstone"
+    },
+    "type=top": {
+      "model": "altum:block/siltstone_slab_top"
+    }
+  }
+}

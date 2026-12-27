@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_plant": {
+      "conditions": {
+        "items": [
+          {
+            "items": "altum:dry_reeds"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "altum:dry_reed_thatch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_plant"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "altum:dry_reed_thatch"
+    ]
+  }
+}

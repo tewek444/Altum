@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "altum:swamp",
+    "altum:mangrove_swamp",
+    "altum:lake",
+    "altum:willow_swamp"
+  ]
+}
